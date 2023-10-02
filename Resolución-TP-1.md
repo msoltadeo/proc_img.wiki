@@ -12,14 +12,14 @@ Cuando el tamaño de la ventana aumenta demasiado, por ejemplo 43x43, La delimit
 
 ## Ejercicio 2
 En este ejercicio debemos realizar la validación de un formulario detectando si los usuarios lo llenaron correctamente. Para cumplir con el objetivo realicé los siguientes pasos:
-1 - Umbralé la imagen para obtener una imagen booleana para distinguir bien el fondo del resto. Todo lo que es mayor o igual a 200 lo defino como fondo. 
-2 - Busqué todas las lineas horizontales buscando las filas de píxeles con gran cantidad de 0
-3 - Definí el alto de la celda buscando las líneas horizontales que no estaban juntas, una al lado de la otra. Puesto que una línea del formulario puede tener de ancho más de un píxel
-4 - Realicé el mismo procedimiento para el ancho de la celda
-5 - Manualmente definí cada una de las celdas de interés según el campo que estoy estudiando
-6 - Dentro de cada celda busqué componentes conectados, cantidad, ancho y centroides
-7 - Eliminé los componentes más pequeños y el fondo
-8 - Escribí una función para encontrar espacios en blanco. Es similar a lo realizado en (2) con la diferencia de que en este caso buscamos lineas de píxeles blancos continuas. Seleccioné un umbral para definir qué es un espacio entre palabras y que no. 
-9 - Una vez que obtuve la cantidad de caracteres y espacios en cada celda, procedí a la validación propuesta en el enunciado
+1. Umbralé la imagen para obtener una imagen booleana para distinguir bien el fondo del resto. Todo lo que es mayor o igual a 200 lo defino como fondo. 
+2. Busqué todas las lineas horizontales buscando las filas de píxeles con gran cantidad de 0
+3. Definí el alto de la celda buscando las líneas horizontales que no estaban juntas, una al lado de la otra. Puesto que una línea del formulario puede tener de ancho más de un píxel
+4. Realicé el mismo procedimiento para el ancho de la celda
+5. Manualmente definí cada una de las celdas de interés según el campo que estoy estudiando
+6. Dentro de cada celda busqué componentes conectados, cantidad, ancho y centroides
+7. Eliminé los componentes más pequeños y el fondo
+8. Escribí una función para encontrar espacios en blanco. Es similar a lo realizado en (2) con la diferencia de que en este caso buscamos lineas de píxeles blancos continuas. Seleccioné un umbral para definir qué es un espacio entre palabras y que no. 
+9. Una vez que obtuve la cantidad de caracteres y espacios en cada celda, procedí a la validación propuesta en el enunciado
 
 Nota: No logré la validación del formulario 4 para el mail puesto que la L y la A estaban unidad por un píxel.  
