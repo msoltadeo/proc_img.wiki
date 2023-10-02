@@ -10,7 +10,7 @@ En mi caso, probé con diferentes ventanas para realizar la equalización, 3x3, 
 En general, cuando utilizo ventanas muy pequeñas, como ser la de 3x3, el resultado no es tan bueno. Sin embargo, cuando utilizo ventanas más grandes, como la de 21x21, las formas se ven mejor. 
 Cuando el tamaño de la ventana aumenta demasiado, por ejemplo 43x43, La delimitación de los objetos comienza a ser borrosa. 
 
-##Ejercicio 2
+## Ejercicio 2
 En este ejercicio debemos realizar la validación de un formulario detectando si los usuarios lo llenaron correctamente. Para cumplir con el objetivo realicé los siguientes pasos:
 1 - Umbralé la imagen para obtener una imagen booleana para distinguir bien el fondo del resto. Todo lo que es mayor o igual a 200 lo defino como fondo. 
 2 - Busqué todas las lineas horizontales buscando las filas de píxeles con gran cantidad de 0
